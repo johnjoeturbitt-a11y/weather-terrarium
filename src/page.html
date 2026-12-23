@@ -1,0 +1,40 @@
+<canvas id="view" tabindex="0" aria-label="The terrarium. Drag to turn it, pinch or scroll to come closer, tap a creature to say hello. Arrow keys turn it, plus and minus zoom, H greets whoever is waiting."></canvas>
+<div id="boot"><p>Filling the jar<span></span></p></div>
+
+<header id="hud" hidden>
+  <button id="place" aria-label="Open the forecast"><i id="mic"></i><span><b id="pl"></b><small id="cond"></small></span></button>
+  <div id="tools">
+    <button id="bSound" class="round" aria-label="Sound"></button>
+    <button id="bCard" class="round" aria-label="Take a postcard"></button>
+    <button id="bJar" class="round" aria-label="Terrarium settings"></button>
+  </div>
+</header>
+<div id="pill" hidden><i></i><span></span><button id="bCork" aria-label="Put the cork back">Cork it</button></div>
+
+<div id="foot" hidden>
+  <p id="say" role="status" aria-live="polite"></p>
+  <div id="acts"><button id="bRit"></button><button id="bRit2" hidden></button></div>
+  <nav id="dock" aria-label="Terrarium">
+    <button data-p="plant"><i></i><span>Plant</span></button>
+    <button data-p="shelf"><i></i><span>Shelf</span></button>
+    <button data-p="journal"><i></i><span>Journal</span><em hidden></em></button>
+    <button data-p="sky"><i></i><span>Forecast</span></button>
+  </nav>
+</div>
+
+<div id="rit" hidden>
+  <div><h2></h2><p></p></div>
+  <div id="vial" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="How full the bottle is"><span></span></div>
+  <button id="bLeave">Leave it for now</button>
+</div>
+
+<section id="panel" hidden aria-labelledby="pT"><header><h2 id="pT"></h2><button id="pX" class="round" aria-label="Close"></button></header><div id="pB"></div></section>
+<section id="card" hidden role="dialog" aria-labelledby="cT"></section>
+
+<section id="intro" hidden>
+  <div>
+    <h1>Weather Terrarium</h1>
+    <p>A small world under glass that shares your sky. When it rains where you are, it rains in here too, and somebody comes out to enjoy it.</p>
+    <div id="introForm"></div>
+  </div>
+</section>
